@@ -1,0 +1,2 @@
+experiment_id,configuration,weka_scheme,total,accuracy_pct,spam_precision_weka,spam_recall_weka,spam_f1_weka,spam_f1_from_counts,full_model_build_seconds_weka,true_negatives,false_positives,false_negatives,true_positives
+E11,"NaiveBayes, supervised discretization off",weka.classifiers.bayes.NaiveBayes,4601,79.2871,0.666,0.951,0.784,0.783556666,0.1,1923,865,88,1725

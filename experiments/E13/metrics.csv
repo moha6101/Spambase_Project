@@ -1,0 +1,2 @@
+experiment_id,configuration,weka_scheme,total,accuracy_pct,spam_precision_weka,spam_recall_weka,spam_f1_weka,spam_f1_from_counts,full_model_build_seconds_weka,true_negatives,false_positives,false_negatives,true_positives
+E13,ZeroR + Discretize,"weka.classifiers.meta.FilteredClassifier -F ""weka.filters.supervised.attribute.Discretize -R first-last -precision 6"" -S 1 -W weka.classifiers.rules.ZeroR",4601,60.5955,?,0.000,?,0.000000000,0.04,2788,0,1813,0

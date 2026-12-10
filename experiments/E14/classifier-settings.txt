@@ -1,0 +1,1 @@
+weka.classifiers.meta.FilteredClassifier -F "weka.filters.supervised.attribute.Discretize -R first-last -precision 6" -S 1 -W weka.classifiers.functions.SMO -- -C 10 -N 0 -K "weka.classifiers.functions.supportVector.NormalizedPolyKernel -E 2 -C 0"

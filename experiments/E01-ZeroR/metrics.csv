@@ -1,0 +1,2 @@
+experiment_id,weka_version,classifier,dataset,preprocessing,validation,folds,seed,positive_class,total,correct,accuracy_pct,spam_precision_weka,spam_recall_weka,spam_f_measure_weka,spam_f1_from_counts,full_model_build_seconds_weka,true_negatives,false_positives,false_negatives,true_positives
+E01,3.8.7,weka.classifiers.rules.ZeroR,spambase,none,stratified cross-validation,10,1,1,4601,2788,60.5955,?,0.000,?,0.000,0,2788,0,1813,0

@@ -1,0 +1,10 @@
+{
+  "experiment_id": "E14",
+  "history_entry": "17:00:39 - meta.FilteredClassifier",
+  "version": "3.8.7",
+  "folds": 10,
+  "fold_seed": 1,
+  "positive_class": "1",
+  "training_time": "Weka full training set",
+  "source": "Weka Explorer result buffer"
+}
